@@ -108,14 +108,6 @@
             margin-top: 0;
         }
 
-        .section-note {
-            font-family: var(--font-sans);
-            font-size: 0.85rem;
-            font-style: italic;
-            color: var(--text-muted);
-            margin: -5px 0 15px 0;
-        }
-
         /* --- CONTENT STYLES --- */
         .item-list {
             list-style: none;
@@ -176,10 +168,6 @@
             border: 0;
         }
 
-        /* Compact list for talks and workshops */
-        .talk-list .item { margin-bottom: 18px; }
-        .talk-list .item-title { font-size: 1.15rem; }
-
         /* --- FOOTER --- */
         footer {
             text-align: center;
@@ -222,14 +210,14 @@
             <ul class="item-list">
                 <li class="item">
                     <a href="https://www.youtube.com/watch?v=tZ4JviUx-x4&amp;list=PLBgogxgQVM9sBm7dy-KTntt1yPVNzOZ4H" target="_blank" rel="noopener" class="item-title">Liftoff with Google Antigravity: Build a Video Game with AI</a>
-                    <p class="description">Google's first long-form course on Antigravity. It shows 2,700+ viewers how to get started by building a video game with AI agents.</p>
+                    <p class="description">Google's first long-form course on Antigravity. It shows viewers how to get started by building a video game with AI agents.</p>
                     <div class="embed">
                         <iframe src="https://www.youtube-nocookie.com/embed/tZ4JviUx-x4?list=PLBgogxgQVM9sBm7dy-KTntt1yPVNzOZ4H" title="Liftoff with Google Antigravity" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                     </div>
                 </li>
                 <li class="item">
                     <a href="https://www.youtube.com/playlist?list=PLBgogxgQVM9vI32HTCYv-Z8j4BzAwfsf_" target="_blank" rel="noopener" class="item-title">Vibe Coding for Beginners: From Zero to App</a>
-                    <p class="description">A Gemini CLI course that reached 27,000 learners, 10x my team's usual YouTube audience, with no marketing budget.</p>
+                    <p class="description">A Gemini CLI course that reached 10x my team's usual YouTube audience, with no marketing budget.</p>
                     <div class="embed">
                         <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLBgogxgQVM9vI32HTCYv-Z8j4BzAwfsf_" title="Vibe Coding for Beginners: From Zero to App" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                     </div>
@@ -261,11 +249,18 @@
             <ul class="item-list">
                 <li class="item">
                     <a href="https://gallery-469818.web.app/" target="_blank" rel="noopener" class="item-title">Gallery</a>
-                    <p class="description">A digital scrapbook for physical photos, built with Antigravity. You can see my Gallery below, or visit the source page to create your own.</p>
+                    <p class="description">A digital scrapbook for physical photos. You can see my Gallery below, or visit the source page to create your own.</p>
                     <p class="description">To test the app, open my Gallery on your laptop and click on <b>Photos</b>. Then open the app in your phone's mobile browser, and scan one of those photos.</p>
                     <p class="item-links">
                         <a href="https://gallery-469818.web.app/" target="_blank" rel="noopener">My Gallery &rarr;</a>
                         <a href="https://github.com/Chr1st1anSears/gallery" target="_blank" rel="noopener">Source &rarr;</a>
+                    </p>
+                </li>
+                <li class="item">
+                    <a href="https://github.com/Chr1st1anSears/common-ground" target="_blank" rel="noopener" class="item-title">Common Ground</a>
+                    <p class="description">An app to help two people agree on a movie to watch using the Claude API.</p>
+                    <p class="item-links">
+                        <a href="https://github.com/Chr1st1anSears/common-ground" target="_blank" rel="noopener">Source &rarr;</a>
                     </p>
                 </li>
             </ul>
@@ -283,34 +278,33 @@
                 </li>
                 <li class="item">
                     <a href="https://docs.redhat.com/en/documentation/red_hat_ai_inference_server/3.0/html/getting_started/pr01" target="_blank" rel="noopener" class="item-title">Getting started with Red Hat AI Inference Server</a>
-                    <p class="description">1.0 documentation I led, which helps customers boost the performance of their AI models while reducing costs.</p>
+                    <p class="description">Documentation I launched to help customers boost model performance while reducing the cost of inference.</p>
                 </li>
             </ul>
         </section>
 
-        <section id="talks">
-            <h2 class="section-header">Talks &amp; Workshops</h2>
-            <p class="section-note">No recordings available.</p>
-            <ul class="item-list talk-list">
+        <section id="publications">
+            <h2 class="section-header">Selected Publications</h2>
+            <ul class="item-list">
                 <li class="item">
-                    <span class="item-title">Agentic IDE onboarding workshop</span>
-                    <p class="description">Google &middot; Increased adoption of an agentic IDE on my team by 15%.</p>
+                    <a href="live/documents/globe-letter.pdf" target="_blank" rel="noopener" class="item-title">Why fewer men on campus?</a>
+                    <p class="item-meta">The Boston Globe - February 6, 2026</p>
+                    <p class="description">Combating injustice can have some unintended side effects.</p>
                 </li>
                 <li class="item">
-                    <span class="item-title">Prompt engineering workshop</span>
-                    <p class="description">Google &middot; Piloted with 3 SWEs, then guided 30+ visiting students to build a video game with Gemini and Apps Script.</p>
+                    <a href="live/documents/Lesson-Learned.pdf" target="_blank" rel="noopener" class="item-title">Lesson learned</a>
+                    <p class="item-meta">AA Grapevine - May 2022</p>
+                    <p class="description">What's it like to live as a sober person in Russia? For me, it was informative. And revealing.</p>
                 </li>
                 <li class="item">
-                    <span class="item-title">Getting started with RHTAP</span>
-                    <p class="description">Red Hat &middot; In-person talk that onboarded 50 senior engineers to the platform.</p>
+                    <a href="live/documents/trib-op-ed.pdf" target="_blank" rel="noopener" class="item-title">Don't blame 'the Russians' for Putin's aggression</a>
+                    <p class="item-meta">The Salt Lake Tribune - February 24, 2022</p>
+                    <p class="description">In the aftermath of Putin's invasion of Ukraine, I felt the need to speak out about the difference between the dictator and his people.</p>
                 </li>
                 <li class="item">
-                    <span class="item-title">RHTAP live demos</span>
-                    <p class="description">Red Hat &middot; Live platform demos for customer development teams.</p>
-                </li>
-                <li class="item">
-                    <span class="item-title">RHCSA enablement: logical volumes</span>
-                    <p class="description">Red Hat &middot; Prepared 30 consultants and solution architects for the Red Hat Certified System Administrator exam.</p>
+                    <a href="live/documents/viral-economics.pdf" target="_blank" rel="noopener" class="item-title">Viral Economics</a>
+                    <p class="item-meta">The West View - December 2020</p>
+                    <p class="description">COVID-19 threatened our wallets as well as our lungs. In this piece, my co-author and I took a closer look at how small businesses handled the pandemic.</p>
                 </li>
             </ul>
         </section>
@@ -319,7 +313,7 @@
 
     <footer>
         <div class="socials">
-            <a href="mailto:crsears@google.com" title="Email Me"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:christiansears@icloud.com" title="Email Me"><i class="fas fa-envelope"></i></a>
             <a href="https://www.linkedin.com/in/christian-sears-05b039206/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
             <a href="https://github.com/Chr1st1anSears" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
         </div>
